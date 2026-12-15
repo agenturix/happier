@@ -456,7 +456,8 @@ test('protected pushes cover the complete source except planner-validated notes-
   }
 
   for (const outputName of [
-    'run_ui_e2e', 'run_server_db_contract', 'run_release_contracts', 'run_installers_smoke',
+    // H1: hotfix pushes require exact-source contracts even for unrelated paths.
+    'run_ui_e2e', 'run_server_db_contract', 'run_installers_smoke',
     'run_binary_smoke', 'run_cli_daemon_e2e',
   ]) {
     assert.doesNotMatch(
